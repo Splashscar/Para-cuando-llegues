@@ -1,0 +1,70 @@
+{% extends 'website/base.html' %}
+
+{% block title %}
+Carta 1 | Para Cuando Llegues
+{% endblock %}
+
+{% block content %}
+
+<div class="letter-container">
+
+    <div class="letter">
+
+        <h1>Querida desconocida</h1>
+
+        <p>
+            Si estás leyendo esto,
+            es porque el destino fue más amable de lo que imaginé.
+        </p>
+
+        <p>
+            Durante mucho tiempo soñé con encontrarte.
+        </p>
+
+        <p>
+            No sabía tu nombre.
+            No conocía tu sonrisa.
+            Ni siquiera sabía si nuestros caminos llegarían a cruzarse.
+        </p>
+
+        <p>
+            Pero aun así decidí creer.
+        </p>
+
+        <p>
+            Creer que en algún lugar del mundo existía una persona
+            con quien podría compartir mis días,
+            mis sueños y mi corazón.
+        </p>
+
+        <p>
+            Así nació este lugar.
+        </p>
+
+        <p>
+            Un pequeño rincón construido con esperanza.
+        </p>
+
+        <p>
+            Y si hoy estás aquí...
+            entonces todo este tiempo valió la pena.
+        </p>
+
+        <div class="signature">
+            Con cariño,<br>
+            El hombre que te esperaba ❤️
+        </div>
+
+        <div class="navigation">
+
+            <a href="{% url 'libro' %}" class="btn-secondary">
+                ← Volver al índice
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

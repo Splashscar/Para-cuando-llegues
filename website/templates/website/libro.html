@@ -1,0 +1,80 @@
+{% extends 'website/base.html' %}
+
+{% block title %}
+El Libro | Para Cuando Llegues
+{% endblock %}
+
+{% block content %}
+
+<div class="book-container">
+
+    <div class="intro-card">
+
+    <div class="intro-icon">
+        💌
+    </div>
+
+    <p class="hero-text">
+
+        No sé quién eres.
+
+        <br><br>
+
+        No sé cuándo llegarás.
+
+        <br><br>
+
+        Pero mientras ese día llega,
+        estas cartas guardarán todo aquello
+        que algún día quisiera decirte.
+
+    </p>
+
+</div>
+
+    <div class="chapters">
+
+        <a href="{% url 'carta1' %}" class="chapter-card">
+            <h2>💌 Carta 1</h2>
+            <p>Cuando llegues</p>
+        </a>
+
+        <a href="{% url 'carta2' %}" class="chapter-card">
+            <h2>🌱 Carta 2</h2>
+            <p>Mientras te esperaba</p>
+        </a>
+
+        <a href="{% url 'carta3' %}" class="chapter-card">
+            <h2>❤️ Carta 3</h2>
+            <p>Lo que aprendí sobre el amor</p>
+        </a>
+
+        <a href="{% url 'carta4' %}" class="chapter-card">
+            <h2>🌙 Carta 4</h2>
+            <p>Las promesas que quiero cumplir</p>
+        </a>
+
+        <div class="chapter-card locked">
+            <h2>✨ Carta 5</h2>
+            <p>El día que llegaste</p>
+            <span>🔒 Esta carta espera ser escrita.</span>
+        </div>
+
+        <div class="chapter-card locked">
+            <h2>💍 Carta 6</h2>
+            <p>Nuestro capítulo</p>
+            <span>🔒 Algunas historias necesitan dos autores.</span>
+        </div>
+
+    </div>
+    <div class="book-ending">
+
+        Algunas páginas fueron escritas por la esperanza.
+
+        Otras esperan a que el destino escriba el resto.
+
+    </div>
+
+</div>
+
+{% endblock %}

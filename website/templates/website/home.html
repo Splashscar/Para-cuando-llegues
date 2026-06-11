@@ -1,0 +1,49 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Cuando Llegues</title>
+
+    <link rel="stylesheet" href="{% static 'website/css/style.css' %}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Para Cuando Llegues</h1>
+
+        <div class="message">
+
+            <p>Aún no sé tu nombre.</p>
+
+            <p>No sé cuándo aparecerás.</p>
+
+            <p>No sé en qué lugar del mundo estarás.</p>
+
+            <br>
+
+            <p>Pero mientras llega ese día,</p>
+
+            <p>aquí estoy construyendo un rincón para ti.</p>
+
+        </div>
+
+        <a href="{% url 'libro' %}" class="btn-heart">
+            💌 Abrir el libro
+        </a>
+
+        <div class="footer-text">
+            Creado con esperanza.
+        </div>
+
+    </div>
+
+</body>
+
+</html>
